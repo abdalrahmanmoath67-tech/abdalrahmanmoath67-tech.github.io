@@ -1,0 +1,15 @@
+
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abdalrahmanmoath67_tech.twa",
+      "sha256_cert_fingerprints": [
+        "52:5A:46:AE:CD:90:AA:98:48:BE:F3:D0:D2:D3:4E:C6:D2:9A:45:06:BD:62:53:2C:8F:07:4F:56:53:C6:75:CC"
+      ]
+    }
+  }
+]
